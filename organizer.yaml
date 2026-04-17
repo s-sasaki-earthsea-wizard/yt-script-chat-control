@@ -1,0 +1,9 @@
+version: 1.0
+project: yt-script-chat-control
+sections:
+  - introduction
+  - eu-legislation-background
+  - technical-challenges
+  - security-dilemma
+  - ethical-philosophical-questions
+  - summary
